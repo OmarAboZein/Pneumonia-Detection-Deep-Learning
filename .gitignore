@@ -1,0 +1,43 @@
+# Credentials (NEVER commit these)
+kaggle.json
+
+# Dataset (too large for git)
+chest_xray/
+
+# Trained model checkpoints
+*.keras
+*.h5
+*.pt
+*.pth
+checkpoints/
+
+# Generated plots and images
+*.png
+*.jpg
+*.jpeg
+
+# Python virtual environment
+testnv/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
